@@ -1,0 +1,103 @@
+/* Additional custom styles */
+.upload-container {
+    border: 2px dashed var(--bs-gray-500);
+    border-radius: 5px;
+    padding: 1.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-container:hover {
+    border-color: var(--bs-primary);
+    background-color: rgba(var(--bs-primary-rgb), 0.05);
+}
+
+.preview-container {
+    max-height: 300px;
+    overflow: hidden;
+    margin-top: 1rem;
+    border-radius: 5px;
+    position: relative;
+}
+
+.preview-container img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.sample-clothing-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.sample-clothing-item {
+    border: 2px solid transparent;
+    border-radius: 5px;
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sample-clothing-item:hover {
+    border-color: var(--bs-primary);
+    background-color: rgba(var(--bs-primary-rgb), 0.05);
+}
+
+.sample-clothing-item.active {
+    border-color: var(--bs-primary);
+    background-color: rgba(var(--bs-primary-rgb), 0.1);
+}
+
+.sample-clothing-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.result-container {
+    border: 1px solid var(--bs-gray-700);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.result-title {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.instructions-container {
+    background-color: rgba(var(--bs-info-rgb), 0.1);
+    border-left: 4px solid var(--bs-info);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Animation for processing */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse-animation {
+    animation: pulse 1.5s infinite;
+}
